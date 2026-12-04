@@ -55,7 +55,7 @@ AssignmentSubmissionSystem/
 ## Installation & Setup
 ### 1️⃣ **Clone the Repository**
 ```sh
-git clone https://github.com/christian783/OnlineSubmissionSystem.git
+git clone https://github.com/kessia09/OnlineSubmissionSystem.git
 cd OnlineSubmissionSystem
 ```
 
